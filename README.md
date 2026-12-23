@@ -1,7 +1,3 @@
-EDIT: lol I forgot to erase the generated AI bullshit
-
----
-
 # TDND - Text-Based Dungeons and Dragons
 
 TDND is a hobby project that combines the concepts of Dungeons and Dragons (DnD) with text-based gaming. This project serves as an exploration of Java coding, with potential future plans for Kotlin and Android development.
